@@ -1,0 +1,4 @@
+- today worked on an iot priject which we had to design and inmplement the RFID-based server room control system with the lcd feed back 
+- we used 3 cards which were allowed to control and access the system  as explained below
+- first card will have to be assigned there the ceo and after it display it in the lcd 
+- the card
